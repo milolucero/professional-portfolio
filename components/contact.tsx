@@ -43,6 +43,15 @@ export default function Contact() {
           toast.success("Email sent successfully!");
         }}
       >
+        {/* Honeypot field: hidden from real users, bots tend to fill it */}
+        <input
+          name="website"
+          type="text"
+          tabIndex={-1}
+          autoComplete="off"
+          style={{ position: "absolute", left: "-9999px", width: "1px", height: "1px", overflow: "hidden" }}
+          aria-hidden="true"
+        />
         <input
           name="senderEmail"
           type="email"
