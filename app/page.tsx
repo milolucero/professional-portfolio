@@ -1,6 +1,7 @@
 import About from "@/components/about";
 import Awards from "@/components/awards";
 import Contact from "@/components/contact";
+import Educations from "@/components/educations";
 import Experience from "@/components/experience";
 import Intro from "@/components/intro";
 import Projects from "@/components/projects";
@@ -16,6 +17,7 @@ export default function Home() {
       <Projects />
       <Skills />
       <Experience />
+      <Educations />
       <Awards />
       <Contact />
     </main>

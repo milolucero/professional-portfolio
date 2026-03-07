@@ -60,6 +60,10 @@ export const links = [
     hash: "#experience",
   },
   {
+    name: "Education",
+    hash: "#education",
+  },
+  {
     name: "Awards",
     hash: "#awards",
   },
@@ -159,6 +163,17 @@ export const experiencesData = [
     description:
       "This 2.5 year program provided a solid foundation in information technology with focus on desktop and web application development, database management, and IT infrastructure.",
     icon: React.createElement(LuGraduationCap),
+    date: "2021 - 2023",
+  },
+] as const;
+
+export const educationData = [
+  {
+    title: "Business Information Technology",
+    location: "Winnipeg, Manitoba",
+    description:
+      "This 2.5 year program provided a solid foundation in information technology with focus on desktop and web application development, database management, and IT infrastructure.",
+    logo: React.createElement(CgWorkAlt),
     date: "2021 - 2023",
   },
 ] as const;
