@@ -48,12 +48,11 @@ export default function Experience() {
               }}
             >
               <h3 className="font-semibold capitalize">{item.title}</h3>
-              <p className="!text-sm !font-semibold text-gray-500 !mt-0">
-                {item.location}
-              </p>
-              <p className="!mt-2 !font-normal text-gray-700 dark:text-white/75">
-                {item.description}
-              </p>
+              <div style={{ display: "flex", justifyContent: "space-between" }}>
+                <p className="!text-sm !font-semibold text-gray-500 !mt-0">{item.employer ?? ""}</p>
+                <p className="!text-sm !font-semibold text-gray-500 !mt-0">{item.location}</p>
+              </div>
+              <p className="!mt-2 !font-normal text-gray-700 dark:text-white/75">{item.description}</p>
             </VerticalTimelineElement>
           </React.Fragment>
         ))}

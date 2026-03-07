@@ -29,6 +29,15 @@ type Award = {
   description: string;
 };
 
+type Experience = {
+  title: string;
+  location: string;
+  employer?: string;
+  description: string;
+  icon: React.ReactElement;
+  date: string;
+};
+
 export const personalDetails = {
   firstName: "Camilo",
   lastName: "Lucero",
@@ -147,9 +156,10 @@ export const skillsData = [
   "Scrum",
 ] as const;
 
-export const experiencesData = [
+export const experiencesData: Experience[] = [
   {
-    title: "Lorapp Co-founder",
+    title: "Startup Co-founder",
+    employer: "Lorapp",
     location: "Bogota, Colombia",
     description:
       "Innovative e-book platform for university students. My role focused on product management, UI/UX design, and front-end development.",
@@ -157,7 +167,8 @@ export const experiencesData = [
     date: "2016 - 2018",
   },
   {
-    title: "RRC - Business Information Technology",
+    title: "Business Information Technology graduate",
+    employer: "Red River College",
     location: "Winnipeg, Manitoba",
     description:
       "2.5-year diploma focused on desktop and web application development, database management, and IT infrastructure.",
@@ -165,7 +176,8 @@ export const experiencesData = [
     date: "2021 - 2023",
   },
   {
-    title: "Beyoutee - Full-Stack Developer (React/Next.js)",
+    title: "Full-Stack Developer (React/Next.js)",
+    employer: "Beyoutee",
     location: "Winnipeg, Manitoba",
     description:
       "4-month co-op placement. I developed new features and optimized the performance of the web application.",
@@ -173,7 +185,8 @@ export const experiencesData = [
     date: "2023",
   },
   {
-    title: "Bookmatic - Back-end Developer (.NET)",
+    title: "Back-end Developer (.NET)",
+    employer: "Bookmatic",
     location: "USA (remote)",
     description:
       "3-month co-op placement. I developed the test suite for a microservices REST API in C#.",
@@ -181,7 +194,8 @@ export const experiencesData = [
     date: "2024",
   },
   {
-    title: "Exchange Technology Services - Service Desk Analyst",
+    title: "Service Desk Analyst",
+    employer: "Exchange Technology Services",
     location: "Winnipeg, Manitoba",
     description:
       "Microsoft 365 / Azure AD Administration, IT support, network monitoring for multiple companies in the aerospace industry.",
@@ -189,14 +203,15 @@ export const experiencesData = [
     date: "Sep 2024 - Jan 2026",
   },
   {
-    title: "Manitoba Hydro International - Full-stack Web Developer",
+    title: "Full-stack Web Developer",
+    employer: "Manitoba Hydro International",
     location: "Winnipeg, Manitoba",
     description:
       "Developing and maintaining internal APIs that support the company's applications.",
     icon: React.createElement(TbCloudDataConnection),
     date: "Jan 2026 - Present",
   },
-] as const;
+];
 
 export const awardsData: Award[] = [
   {
