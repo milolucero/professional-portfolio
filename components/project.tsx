@@ -9,7 +9,7 @@ import { FaGithub, FaYoutube } from "react-icons/fa";
 import { IoMdOpen } from "react-icons/io";
 import Link from "next/link";
 import ModalVideo from "react-modal-video";
-import "node_modules/react-modal-video/scss/modal-video.scss";
+import "react-modal-video/scss/modal-video.scss";
 
 type ProjectProps = (typeof projectsData)[number];
 

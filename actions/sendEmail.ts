@@ -32,7 +32,7 @@ export const sendEmail = async (formData: FormData) => {
     data = await resend.emails.send({
       from: `${personalDetails.websiteName} <onboarding@resend.dev>`,
       to: personalDetails.email,
-      reply_to: senderEmail as string,
+      replyTo: senderEmail as string,
       subject: "New message from contact form",
       react: React.createElement(ContactFormEmail, {
         senderEmail: senderEmail as string,
