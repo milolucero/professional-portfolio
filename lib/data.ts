@@ -126,7 +126,7 @@ export const projectsData: Project[] = [
     demoUrl: "https://bitsandbytesassociation.ca/",
   },
   {
-    title: "Cryptocurrency Investment Bot",
+    title: "Automated Trading Bot",
     description:
       "Profitable CLI bot that monitored multiple cryptocurrency exchanges and identified arbitrage opportunities between them to perform automated trades when favorable conditions were met.",
     tags: ["NodeJS", "Algorithms", "APIs", "AWS"],
