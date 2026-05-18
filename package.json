@@ -43,7 +43,7 @@
     "flatted": "^3.4.2",
     "picomatch@<2.3.2": "^2.3.2",
     "picomatch@>=3 <4.0.4": "^4.0.4",
-    "brace-expansion@<2": "^1.1.12",
+    "brace-expansion@<2": "^1.1.13",
     "brace-expansion@>=2 <3": "^2.0.3",
     "brace-expansion@>=4": "^5.0.6",
     "postcss": "^8.5.10",
