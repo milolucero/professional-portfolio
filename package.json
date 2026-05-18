@@ -42,7 +42,10 @@
     "glob": "^10.5.0",
     "flatted": "^3.4.2",
     "picomatch@<2.3.2": "^2.3.2",
-    "picomatch@>=3 <4.0.4": "^4.0.4"
+    "picomatch@>=3 <4.0.4": "^4.0.4",
+    "brace-expansion@<2": "^1.1.12",
+    "brace-expansion@>=2 <3": "^2.0.3",
+    "brace-expansion@>=4": "^5.0.6"
   },
   "devDependencies": {
     "@types/react-modal-video": "^1.2.3",
