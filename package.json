@@ -20,8 +20,8 @@
     "eslint": "8.43.0",
     "eslint-config-next": "^14.2.35",
     "framer-motion": "^12.35.0",
-    "next": "^16.1.6",
-    "postcss": "8.4.31",
+    "next": "^16.2.6",
+    "postcss": "^8.5.10",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-hot-toast": "^2.4.1",
@@ -39,7 +39,15 @@
     "editorconfig": {
       "minimatch": "^9.0.6"
     },
-    "glob": "^10.5.0"
+    "glob": "^10.5.0",
+    "flatted": "^3.4.2",
+    "picomatch@<2.3.2": "^2.3.2",
+    "picomatch@>=3 <4.0.4": "^4.0.4",
+    "brace-expansion@<2": "^1.1.12",
+    "brace-expansion@>=2 <3": "^2.0.3",
+    "brace-expansion@>=4": "^5.0.6",
+    "postcss": "^8.5.10",
+    "yaml": "^2.8.3"
   },
   "devDependencies": {
     "@types/react-modal-video": "^1.2.3",
